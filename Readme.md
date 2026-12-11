@@ -37,3 +37,27 @@ Add a user prompt and get the response in the same terminal. Press Ctrl + c to e
 ADK web interface opens up in the browser. We can give a prompt and get the response
 
 
+-------------------------------------------------------------
+
+# Session2: Create agent using Open AI models
+
+- In the terminal window, type: adk create SecondBotUsingOpenAI
+- For the Choose a model for the root agent:, Select Choose model : 3
+- pip install litellm 
+- in the .env file, add the OPENAI_API_key
+- We also add the different model configurations using generate_content_config
+
+from google.adk.agents.llm_agent import Agent
+from google.adk.models.lite_llm import LiteLlm
+from google.genai import types
+
+root_agent = Agent(
+    model=LiteLlm(model="openai/gpt-4o"), #model=MODEL_CLAUDE_SONNET
+    name='root_agent',
+    description='A helpful assistant for user questions.',
+    instruction='Answer user questions to the best of your knowledge',
+     generate_content_config=types.GenerateContentConfig(
+            temperature=0.7,
+            max_output_tokens=512
+        )
+)

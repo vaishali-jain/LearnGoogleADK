@@ -10,23 +10,18 @@ Google Agent Development Kit (ADK) is an open-source framework from Google for b
 - Local dev UI, CLI & evaluation: Test and debug agents locally via terminal or a web playground (adk web) to inspect events, traces, and state, alongside built-in evaluation tools.
 - Model & deployment flexibility: Works with Gemini and other models (e.g., via LiteLLM), and runs locally, in containers, on Cloud Run, Google Kubernetes Engine, or Vertex AI.
 
-# Setup your first agent in ADK
-## Learning the basics
-# Run your first Google ADK agent
-# Switch models from gemini to Open AI, anthropic, ollama
-
-# Steps to Create First agent using Google ADK on windows
+# Steps to Create and run your first agent using Google ADK on windows
 - Create a folder LearnGoogleADK and open it in visual studio code
 - Open the terminal in Visual studio code.
 - Create virtual environment using below command. This will create .venv folder in the     LearnGoogleADK folder
-- python -m venv .venv
+- <span style="color: red;">python -m venv .venv</span>
 - Add Readme.md file and add notes as you go along
-- Activate the virtual environment: .venv\scripts\activate
+- Activate the virtual environment: <span style="color: red;">.venv\scripts\activate</span>
 - Install GoogleADK: 
-- pip install google-adk
+- <span style="color: red;">pip install google-adk</span>
 - Check ADK version using below command. if you get the version back that means ADK was installed successfully
--- adk --version
-- Create Agent project: adk create MyFirstBot
+-- <span style="color: red;">adk --version</span>
+- Create Agent project: <span style="color: red;">adk create MyFirstBot</span>
 - Choose a model for the root agent: gemini-3.5-flash 
 - Select 1 for Choose model and hit enter
 - Choose a backend: Google AI
@@ -35,9 +30,9 @@ Google Agent Development Kit (ADK) is an open-source framework from Google for b
 - this adds the MyFirstBot folder. It contains 
 ## __init__.py file: This file is part of MyFirstBot package. It initializes the package and imports the agent module.
 ## agent.py file has the agent module that contains the core functionality of the bot, including its behavior and decision-making processes.
-- Run the agent: adk run  MyFirstBot
+- Run the agent: <span style="color: red;">adk run  MyFirstBot</span>
 Add a user prompt and get the response in the same terminal. Press Ctrl + c to exit the prompt
-- Run the Web interface : adk web
+- Run the Web interface : <span style="color: red;">adk web</span>
 - Once the application startup complete, Open the link mentioned like: http://127.0.0.1:8000 
 ADK web interface opens up in the browser. We can give a prompt and get the response
 
